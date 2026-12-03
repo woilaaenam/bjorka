@@ -121,7 +121,7 @@
     </p>
 
     <section id="question">
-      <p>> Siapa pembuat prank ini?</p>
+      <p>> siapa pasangan tergokil?</p>
 
       <input
         id="answer"
@@ -151,16 +151,16 @@
 
       const message = document.getElementById("message");
 
-      if (answer === "zra") {
+      if (answer === "ayu dan ezra") {
         document
           .getElementById("question")
           .classList.add("hidden");
 
         message.innerHTML = `
           <p>ACCESS GRANTED</p>
-          <p class="success">WOYYYY!!! 😂</p>
-          <p class="success">LU KENA PRANK BRO!</p>
-          <p>Tenang, HP lu aman. Ini cuma website prank.</p>
+          <p class="success">makasih, kita emang segokil itu</p>
+          <p class="success">keren bisa tauu</p>
+          <p>gokil juga lu bisa tau, ga kudet ternyata.</p>
           <button onclick="location.reload()">REPLAY</button>
         `;
       } else {
